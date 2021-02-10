@@ -5,3 +5,4 @@
 1. สร้างฐานข้อมูลขึ้นมาแล้วนำไฟล์นามสกุล SQL Import เข้าไปยังฐานข้อมูลนั้น
 1. ตั้งค่าฐานข้อมูลในไฟล์ config.php
 1. ตั้งค่าในไฟล์ addmusic.html และ amq.php โดยเปลี่ยนจาก youtubedataapi เป็นคีย์ API จาก [Youtube Data API](https://developers.google.com/youtube/v3/getting-started)
+1. หลังจากเครื่องที่เปิดไฟล์ให้เข้าไฟล์ index.html ผ่านเซิฟเวอร์ และให้ลูกค้าสแกนหรือเข้าหน้า addmusic.html เพื่อเพิ่มเพลง เท่านี้ก็เสร็จเรียบร้อยแล้ว
