@@ -1,4 +1,4 @@
 Welcome to the MKRM wiki!
 
-[https://github.com/boyphongsakorn/MKRM/wiki/How-To-Install](วิธีการติดตั้ง)
+- [วิธีการติดตั้ง](https://github.com/boyphongsakorn/MKRM/wiki/How-To-Install)
 - วิธีการปรับแต่งแบบง่ายๆ
